@@ -6,7 +6,9 @@ Then, copy the file `settings-dist.json` and rename it to `settings.json` and fi
 * `app_secret`
 * `token`
 * `token_secret`
-* ``
-* ``
-* ``
+* `last_id`
+* `max_id`
+* `delay`
+* `limit`
+* `processing_limit`
 
