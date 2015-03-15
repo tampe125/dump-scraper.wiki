@@ -1,4 +1,4 @@
-This is very the magic happens: we have downloaded our dumps, calculated their score, but how can we effectively know if what we're looking at is an ugly debug file or a juicy hash list?  
+This is where the magic happens: we have downloaded our dumps, calculated their score, but how can we effectively know if what we're looking at is an ugly debug file or a juicy hash list?  
 
 Simple, you have to run the classifier:  
 `python classify.py`
