@@ -6,7 +6,7 @@
 **A:** Yes, I have. However I can't tell you *when* since I work on this project on free time and I don't have a lot of it  
 
 #####Q: How are tweets organized?
-**A:** The main idea behind Dump Scraper is to work on files saved on the filesystem. Every step (scrape, organize, classify) will create *new files* instead of moving the existing ones. In this way, if anything goes wrong or we improve the algorithm, you'll be able to work again on the same files, you simply have to delete the output.  
+**A:** The main idea behind Dump Scraper is to work on files saved on the filesystem. Every step (scrape, organize, classify) will create *new files* instead of moving the existing ones. In this way, if anything goes wrong or we improve the algorithm, you'll be able to work again on the same files, you'll simply have to delete the output.  
 
 All dumps will be stored under the `data` directory:  
 
