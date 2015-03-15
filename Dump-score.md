@@ -7,7 +7,7 @@ Calculating it is very easy, you simply have to call the following script:
 Arguments could be one of the following one:  
  * `since` Starting date in the format YYYY-MM-DD. If the `until` argument is not supplied, Dump Scraper will only process this day
  * `until` Stop date in the format YYYY-MM-DD
- * `train` Use it to calculate the score for the training data
+ * `train` Use it to calculate the score for the training data, more info [[here|Create train data]]
 
 You have to supply the `since` or `train` one; if you supply the `since` one, you can use the `until` one, too, so you can set a start/stop date.  
 
