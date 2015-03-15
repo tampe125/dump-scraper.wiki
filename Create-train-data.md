@@ -1,5 +1,6 @@
 I won't lie to you: this is the most boring part.  
-Sadly this is **the most important**, too. We have to provide to our classifier some train data, so it can understand how the score values are distributed.  
+Sadly this is **the most important**, too.  
+We have to provide to our classifier some train data, so it can understand how the score values are distributed.  
 Once we have them, we can improve the score of every dump by looking at their neighbors and classify it in a more reliable way. The name of this algorithm is **K Nearest Neighbors**, for more info I suggest you to take a look at its [Wikipedia page](http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm).  
 
 So back to the business.  
