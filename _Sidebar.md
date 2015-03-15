@@ -5,9 +5,9 @@
   * [[Create train data]]
 * [[Dump organization|Dump organization]]
 * [[Info extraction|Info extraction]]
-* [[Plain passwords management|Plain management]]
 * [[FAQ]]
 
 ## Miscellanea
 * [[Scraping for old tweets|Old tweets]]
 * [[Wordlist management|Manage wordlists]]
+* [[Plain passwords management|Plain management]]
