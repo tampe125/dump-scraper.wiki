@@ -9,7 +9,7 @@ You have to scrape [[some tweets|Tweet scraping]], then manually move them insid
     training
       `- hash
       `- plain
-      `- train
+      `- trash
 
 After you collected at least 20 of each type, you can calculate their score:  
 `php organize.php --train`  
