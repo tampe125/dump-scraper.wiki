@@ -11,7 +11,11 @@ You have to scrape [[some tweets|Tweet scraping]], then manually move them insid
       `- plain
       `- trash
 
+Dump Scraper provides an interactive way to fetch training data from your dumps, simply type:
+`dumpscraper training --getdata`  
+and you'll see the first few lines of every file, so you can categorize it.
+
 After you collected at least 20 of each type, you can calculate their score:  
-`php organize.php --train`  
+`dumpscraper training --getscore`  
 
 A file named `features.csv` will be created inside the `training` folder. This is extremely important, since it will be used to guess the correct type of the downloaded dumps.
