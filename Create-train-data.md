@@ -11,7 +11,7 @@ You have to scrape [[some tweets|Tweet scraping]], then manually move them insid
       `- plain
       `- trash
 
-Dump Scraper provides an interactive way to fetch training data from your dumps, simply type:
+Dump Scraper provides an interactive way to fetch training data from your dumps, simply type:  
 `dumpscraper training --getdata`  
 and you'll see the first few lines of every file, so you can categorize it.
 
