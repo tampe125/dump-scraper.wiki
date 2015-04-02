@@ -1,8 +1,7 @@
 Before starting to use Dump Scraper, you have to configure it.  
 
 First of all, you have to create your own Twitter application: you can easily do that [here](https://apps.twitter.com/).  
-Then you have to grab the latest version of [Composer](https://getcomposer.org/download/) and install the dependencies running `php composer.phar install`.  
-Finally, copy the file `settings-dist.json` and rename it to `settings.json` and fill the required values.  
+Then copy the file `settings-dist.json` and rename it to `settings.json` and fill the required values.  
 
 * `app_key` The Consumer Key of your application
 * `app_secret` The Consumer Secret of your application
