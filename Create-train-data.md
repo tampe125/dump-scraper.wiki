@@ -14,6 +14,7 @@ You have to scrape [[some tweets|Tweet scraping]], then manually move them insid
 Dump Scraper provides an interactive way to fetch training data from your dumps, simply type:  
 `dumpscraper training --getdata`  
 and you'll see the first few lines of every file, so you can categorize it.
+![](https://github.com/tampe125/dump-scraper/blob/master/documentation/training.png)
 
 After you collected at least 20 of each type, you can calculate their score:  
 `dumpscraper training --getscore`  
