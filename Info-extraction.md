@@ -1,7 +1,7 @@
 Now we get the reward of our hard work: once every file is organized, let's extract its information.  
 
 Once again, it's just a matter of running a simple script:  
-`php extract.php <arguments>`  
+`dumpscraper extract <arguments>`  
 
 Arguments could be one of the following one:  
  * `since` Starting date in the format YYYY-MM-DD. If the `until` argument is not supplied, Dump Scraper will only process this day
