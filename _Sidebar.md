@@ -2,7 +2,6 @@
 * [[Configuration|Configuration]]
 * [[Tweet scraping|Tweet scraping]]
 * [[Create train data]]
-* [[Calculate dump score|Dump score]]
 * [[Dump organization|Dump organization]]
 * [[Info extraction|Info extraction]]
 * [[FAQ]]
