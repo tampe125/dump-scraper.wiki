@@ -8,5 +8,3 @@
 
 ## Miscellanea
 * [[Scraping for old tweets|Old tweets]]
-* [[Wordlist management|Manage wordlists]]
-* [[Plain passwords management|Plain management]]
