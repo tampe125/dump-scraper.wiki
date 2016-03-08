@@ -1,4 +1,4 @@
-Dump Scraper and its documentation are Copyright © 2015 Davide Tampellini / FabbricaBinaria.
+Dump Scraper and its documentation are Copyright © 2015-2016 Davide Tampellini / FabbricaBinaria.
 
 Dump Scraper is Open Source Software, distributed under the [GNU General Public License, version 3](http://www.gnu.org/licenses/gpl-3.0.html) of the license, or (at your option) any later version.
 
