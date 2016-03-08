@@ -14,18 +14,24 @@ All dumps will be stored under the `data` directory:
     data
       `- organized
         `- hash
-          `- YYYY-MM-DD
-            `- <tweet id>.txt
+          `- YYYY
+             `- MM
+               `- DD
+                 `- <tweet id>.txt
         `- plain
         `- trash
       `- processed
         `- hash
-          `- YYYY-MM-DD
-            `- <tweet id>.txt
+          `- YYYY
+             `- MM
+               `- DD
+                `- <tweet id>.txt
         `- plain
       `- raw
-          `- YYYY-MM-DD
-            `- <tweet id>.txt
+          `- YYYY
+             `- MM
+               `- DD
+                `- <tweet id>.txt
             `- features.csv
 
 * `raw` Stores all the dumps downloaded from PasteBin, creating one directory for each day
